@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Speaker </title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-uppercase" href="#">Aurora</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Características</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="inicio" class="hero d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3">Aurora Smart Speaker</h1>
+      <p class="lead mb-4">el portatil que vino a rebolucioanar la tegnologia con mas capacidad de bateria un sonido envolvente y una de las redes mas rapidas que ahy en este tiempo .</p>
+      <a href="#features" class="btn btn-gradient btn-lg px-4 py-2">Descubre más</a>
+    </div>
+  </header>
+
+  <!-- Características -->
+  <section id="features" class="container my-5 py-4">
+    <h2 class="text-center fw-bold mb-5 text-primary">Características Destacadas</h2>
+    <div class="row gy-4 gx-4">
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card feature-card text-center p-4 shadow-sm">
+          <i class="bi bi-volume-up-fill fs-1 text-primary mb-3"></i>
+          <h5 class="fw-bold">Sonido 360°</h5>
+          <p>Disfruta de una experiencia sonora envolvente con calidad premium en cualquier espacio.</p>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card feature-card text-center p-4 shadow-sm">
+          <i class="bi bi-wifi fs-1 text-primary mb-3"></i>
+          <h5 class="fw-bold">Conectividad Total</h5>
+          <p>Compatible con Wi-Fi, Bluetooth y asistentes de voz inteligentes.</p>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card feature-card text-center p-4 shadow-sm">
+          <i class="bi bi-battery-charging fs-1 text-primary mb-3"></i>
+          <h5 class="fw-bold">Batería de Larga Duración</h5>
+          <p>Hasta 20 horas de reproducción continua con carga rápida incluida.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="gallery" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5 text-dark">Galería de Imágenes</h2>
+      <div class="row g-4">
+        <div class="col-6 col-md-4 col-lg-3">
+          <img src="portatil.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Aurora 1">
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <img src="por.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Aurora 2">
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <img src="tat.avif" class="img-fluid rounded shadow-sm gallery-img" alt="Aurora 3">
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <img src="840_560.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Aurora 4">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="container my-5 py-4">
+    <h2 class="text-center fw-bold mb-4 text-primary">Contáctanos</h2>
+    <div class="row justify-content-center">
+      <div class="col-sm-12 col-md-8 col-lg-6">
+        <form class="p-4 shadow-lg rounded bg-white">
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Nombre</label>
+            <input type="text" class="form-control" placeholder="Tu nombre">
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Correo Electrónico</label>
+            <input type="email" class="form-control" placeholder="nombre@correo.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Mensaje</label>
+            <textarea class="form-control" rows="4" placeholder="Escribe tu mensaje"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gradient w-100 py-2">Enviar Mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2025 Aurora Tech | Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Bootstrap Icons y JS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
